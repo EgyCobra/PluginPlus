@@ -13,11 +13,12 @@
                     {
                         "name":  "Pluginium.IRC",
                         "file":  "Pluginium.IRC.plugin.js",
-                        "version":  "1.0.0",
-                        "date":  "2026-12-25",
+                        "version":  "1.0.1",
+                        "date":  "2026-12-26",
                         "description":  "A full IRC chat window inside Discord, with rooms, private messages and sounds.",
                         "changes":  [
-                                        "First release"
+                                        "Fixed: the chat could stop showing new messages",
+                                        "Simpler names list"
                                     ]
                     },
                     {
