@@ -1,1 +1,54 @@
-{"plugins":[{"name":"PluginPlus.AutoStatus","file":"PluginPlus.AutoStatus.plugin.js","version":"1.0.0","description":"Change your Discord status and/or custom status sentence now or after a delay."},{"name":"PluginPlus.ChatRooms","file":"PluginPlus.ChatRooms.plugin.js","version":"1.0.47","description":"Chat Rooms (MSN chat style server rooms) module for PluginPlus (needs the PluginPlus core plugin)."},{"name":"PluginPlus.Messenger","file":"PluginPlus.Messenger.plugin.js","version":"1.0.0","description":"Messenger (friends list + DM chat) module for PluginPlus (needs the PluginPlus core plugin)."},{"name":"PluginPlus.IRC","file":"PluginPlusS.IRC.plugin.js","version":"1.0.101","description":"IRC Chat window module for PluginPlus (needs the PluginPlus core plugin)."},{"name":"PluginPlus","file":"PluginPlusS.plugin.js","version":"1.0.85","description":"Header card for Discord's member list with clock, weather, live member counts, backgrounds, a mouse editing mode and a tabbed settings window."}]}
+{
+    "plugins":  [
+                    {
+                        "name":  "Pluginium",
+                        "file":  "Pluginium.plugin.js",
+                        "version":  "1.0.0",
+                        "date":  "2026-12-25",
+                        "description":  "Header card for the member list with clock, weather and live member counts, plus bubbles, backgrounds, themes and all the settings.",
+                        "changes":  [
+                                        "First release"
+                                    ]
+                    },
+                    {
+                        "name":  "Pluginium.IRC",
+                        "file":  "Pluginium.IRC.plugin.js",
+                        "version":  "1.0.0",
+                        "date":  "2026-12-25",
+                        "description":  "A full IRC chat window inside Discord, with rooms, private messages and sounds.",
+                        "changes":  [
+                                        "First release"
+                                    ]
+                    },
+                    {
+                        "name":  "Pluginium.ChatRooms",
+                        "file":  "Pluginium.ChatRooms.plugin.js",
+                        "version":  "1.0.0",
+                        "date":  "2026-12-25",
+                        "description":  "Turns the channels of your servers into MSN style chat rooms.",
+                        "changes":  [
+                                        "First release"
+                                    ]
+                    },
+                    {
+                        "name":  "Pluginium.Messenger",
+                        "file":  "Pluginium.Messenger.plugin.js",
+                        "version":  "1.0.0",
+                        "date":  "2026-12-25",
+                        "description":  "Your friends list and direct messages in one small window.",
+                        "changes":  [
+                                        "First release"
+                                    ]
+                    },
+                    {
+                        "name":  "Pluginium.AutoStatus",
+                        "file":  "Pluginium.AutoStatus.plugin.js",
+                        "version":  "1.0.0",
+                        "date":  "2026-12-25",
+                        "description":  "Changes your Discord status or your status sentence, now or after a delay you choose.",
+                        "changes":  [
+                                        "First release"
+                                    ]
+                    }
+                ]
+}
